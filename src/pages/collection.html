@@ -1,0 +1,41 @@
+<!--@page {"title":"Shop the collection | Ruracio gowns, occasion dresses, kitenge and suits | House of Nemak's","desc":"Shop the House of Nemak's collection: Harusi wedding and ruracio gowns, Siku Yangu occasion dresses, Mtaani everyday kitenge and Koti tailored suits, all made to measure in Nairobi with prices shown.","nav":"collection","light":true}-->
+<section class="page-hero compact" data-kipimo="The collection" aria-labelledby="t">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold-l)"><!--@season--></p>
+    <h1 id="t">The collection.</h1>
+    <p class="lead">Ruracio gowns, occasion dresses, everyday kitenge and suits. Every piece made to your measure. Prices include the fabric.</p>
+  </div>
+</section>
+<div class="toolbar" data-kipimo="Filter">
+  <div class="wrap">
+    <h2 class="sr-only">Filter and sort</h2>
+    <div class="chips" role="group" aria-label="Filter by occasion"><!--@render filters--></div>
+    <div class="tools"><span class="count" id="count" aria-live="polite"></span><label class="sr-only" for="sort">Sort by</label><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+  </div>
+</div>
+<section class="calico" data-kipimo="The pieces" aria-label="Pieces" style="padding-top:12px">
+  <div class="wrap">
+    <p class="lead" id="groupIntro" aria-live="polite" style="margin-bottom:1.4rem">All pieces in the collection.</p>
+    <div class="grid shop" id="grid"><!--@render collectionGrid--></div>
+    <p class="note">Can't see what you have in mind? Bring a photo. Almost anything can be made to your measure.</p>
+  </div>
+</section>
+<section class="banner" data-kipimo="Bridal parties" aria-labelledby="brT" style="min-height:60vh">
+  <!--@film bridal-wide|full|A bridal party in wine-red satin and ruracio guests in kitenge-->
+  <div class="wrap">
+    <h2 id="brT">Dressing a bridal party?</h2>
+    <p>One colour, every woman in her own cut. From KSh 8,500 each, for six or more.</p>
+    <div class="ctas"><a class="btn btn-gold" href="bridal-parties.html">How it works</a></div>
+  </div>
+</section>
+<section data-kipimo="New" aria-label="New this season">
+  <div class="wrap"><!--@render seasonDrop--></div>
+</section>
+<section class="dark" data-kipimo="The archive" aria-labelledby="arch">
+  <div class="wrap">
+    <p class="eyebrow">The archive</p>
+    <h2 id="arch">Every season stays here.</h2>
+    <p class="lead">When a new season arrives, the last one moves into the archive, so you can always find the piece you saw at a friend's wedding.</p>
+    <div style="margin-top:1.6rem"><!--@render archive--></div>
+  </div>
+</section>

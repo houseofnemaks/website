@@ -1,0 +1,70 @@
+<!--@page {"title":"Book a fitting | Made to measure in Nairobi | House of Nemak's","desc":"Book a free first conversation and fitting with House of Nemak's in Nairobi. Send your request on WhatsApp or by email. Monday to Friday, 8am to 6pm.","nav":"","light":true}-->
+<section class="page-hero" data-kipimo="Book" aria-labelledby="t" style="padding-bottom:40px">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold-l)">Book a fitting</p>
+    <h1 id="t">Bring a date and a vague idea.</h1>
+    <p class="lead">That is how most good clothes start. The first conversation is free and there is nothing to sign.</p>
+  </div>
+</section>
+<section data-kipimo="Your request" aria-label="Booking" style="padding-top:56px">
+  <div class="wrap book">
+    <div>
+      <p class="lead">Bring a photo of something you love, or something you own and never wear, and we'll work out why together.</p>
+      <ul class="contact-list">
+        <li><span class="ic">{{waIcon}}</span><div><b>Call · text · WhatsApp</b><a href="https://wa.me/{{wa}}" target="_blank" rel="noopener">{{phone}}</a> · <a href="tel:{{phoneIntl}}">call</a></div></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5Zm2 2v.5l7 4.5 7-4.5V7H5Zm14 2.9-7 4.5-7-4.5V17h14V9.9Z"/></svg></span><div><b>Orders</b><a href="mailto:{{orders}}">{{orders}}</a></div></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5Zm2 2v.5l7 4.5 7-4.5V7H5Zm14 2.9-7 4.5-7-4.5V17h14V9.9Z"/></svg></span><div><b>Enquiries</b><a href="mailto:{{info}}">{{info}}</a></div></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 2-1 1.7L11 13V6h2v6.4Z"/></svg></span><div><b>Hours</b>{{hours}}</div></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></span><div><b>Where</b>{{location}}. We send the studio location when we confirm your fitting.</div></li>
+      </ul>
+      <p class="note">May, August, November and December are our busy seasons, and the calendar fills fast. Book early and your date is held.</p>
+    </div>
+
+    <form class="fit" id="bookForm" novalidate aria-describedby="formNote">
+      <div class="row">
+        <div class="field"><label for="fName">Your name <span class="req" aria-hidden="true">*</span></label><input id="fName" name="name" autocomplete="name" required aria-required="true" aria-describedby="eName"><p class="err" id="eName" hidden>Please add your name.</p></div>
+        <div class="field"><label for="fPhone">Phone or WhatsApp <span class="req" aria-hidden="true">*</span></label><input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-required="true" aria-describedby="ePhone" placeholder="07xx xxx xxx"><p class="err" id="ePhone" hidden>Please add a phone number we can reach you on, e.g. 0712 345 678.</p></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="fWhat">What is it for?</label>
+          <select id="fWhat" name="what">
+            <option value="harusi">A wedding or ruracio (Harusi)</option>
+            <option value="bridal">A bridal party or ushers</option>
+            <option value="siku">My day: birthday, graduation, dinner (Siku Yangu)</option>
+            <option value="mtaani">Everyday or office wear (Mtaani)</option>
+            <option value="koti">A suit, jacket or waistcoat (Koti)</option>
+            <option value="kila">Quarter-zip pullover (Kila siku)</option>
+            <option value="alter">Alteration or repair</option>
+            <option value="unsure">Not sure yet</option>
+          </select></div>
+        <div class="field"><label for="fPeople">How many people?</label><input id="fPeople" name="people" type="number" min="1" max="60" value="1" inputmode="numeric"></div>
+      </div>
+      <div class="field" id="pieceField" hidden><label for="fPiece">Piece you liked</label><input id="fPiece" name="piece" readonly></div>
+      <div class="row">
+        <div class="field"><label for="fDate">Date of the occasion</label><input id="fDate" name="date" type="date"></div>
+        <div class="field"><label for="fFit">Best day for a first chat</label><input id="fFit" name="fit" type="date"></div>
+      </div>
+      <div class="field"><label for="fNotes">Notes (optional)</label><textarea id="fNotes" name="notes" placeholder="Colours, the look you have in mind, a fabric you already have..."></textarea></div>
+      <div class="ctas" style="margin-top:.4rem">
+        <button class="btn btn-gold" type="submit" data-via="wa">{{waIcon}}Send on WhatsApp</button>
+        <button class="btn btn-dark" type="submit" data-via="mail">Send by email</button>
+      </div>
+      <p class="err" id="formErr" role="alert"></p>
+      <p class="form-note" id="formNote">Your request opens in WhatsApp or your email app, ready to send to House of Nemak's. Nothing is stored on this website. Please don't send measurements here; we take them in person.</p>
+      <noscript><p class="form-note">This form needs JavaScript. You can also WhatsApp or call {{phone}}, or email {{orders}}.</p></noscript>
+    </form>
+  </div>
+</section>
+<section class="calico" data-kipimo="Questions" aria-labelledby="q">
+  <div class="wrap narrow">
+    <h2 id="q">Straight answers.</h2>
+    <details><summary>Will the price change?</summary><p>No. The written quote is the price you pay.</p></details>
+    <details><summary>How long does a piece take?</summary><p>Our Siku Yangu dresses take one or two fittings and about two weeks. Gowns and suits take longer, because they start with a practice version in calico. Tell us your date at the first talk and we'll tell you honestly whether we can make it.</p></details>
+    <details><summary>Can I bring my own fabric?</summary><p>Yes. Our prices include the fabric shown, so bringing your own lowers the price.</p></details>
+    <details><summary>How do I pay?</summary><p>You get a written quote first. Half when we cut, the rest at the final fitting, by M-Pesa. Payment details come with your quote.</p></details>
+    <details><summary>Do you dress whole bridal parties?</summary><p>Yes. From KSh 8,500 per person for six or more, each one measured and cut for her own body. <a class="text-link" href="bridal-parties.html">How it works</a>.</p></details>
+    <details><summary>Do you make men's wear?</summary><p>Yes: suits, jackets, waistcoats, tunics and shirts. <a class="text-link" href="koti.html">See Koti</a>.</p></details>
+    <details><summary>What if it doesn't fit later?</summary><p>We adjust it. Free for 90 days. Repairs are free for as long as you own it.</p></details>
+    <details><summary>What if it will be late?</summary><p>We tell you first, before you have to ask.</p></details>
+  </div>
+</section>
