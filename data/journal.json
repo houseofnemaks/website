@@ -1,0 +1,102 @@
+[
+  {
+    "id": "a-mistake-we-kept",
+    "title": "A mistake we kept",
+    "kind": "Behind the scenes",
+    "date": "2026",
+    "photo": {"src": "koti-kitenge-panel-jacket", "webp": true, "alt": "The kitenge-panel jacket on a hanger, a few loose threads still visible on the print panels"},
+    "summary": "Look closely at this jacket and you will see loose threads. We kept the picture anyway.",
+    "body": [
+      "Look at the print panels and you will see loose threads. This jacket was photographed before its final trim, and we kept the picture.",
+      "It shows what a garment looks like an hour from finished: honest, a little rough, nearly there. Yours will leave trimmed and pressed.",
+      "We would still rather you saw the work than a photograph that hides it.",
+      "Black jacket, mandarin collar. Orange chain-stitch embroidery at collar and cuffs. Cotton wax print with cowrie motifs set in as two front panels, divided by a black band at the waist. From KSh 8,000."
+    ]
+  },
+  {
+    "id": "why-it-takes-longer",
+    "title": "Why it takes longer",
+    "kind": "Behind the scenes",
+    "date": "2026",
+    "photo": {"src": "the-room-blue-kitenge", "webp": true, "alt": "Blue kitenge under the needle of the JUKI"},
+    "summary": "A dress that is wrong on the day costs more than the dress.",
+    "body": [
+      "A dress that is wrong on the day costs more than the dress. It costs the photographs you won't share. The evening spent pulling at a seam. The second outfit bought in a panic two days before.",
+      "That is why we will not rush a fitting.",
+      "Made well, a piece lasts. Seams finished so they don't fray, hems with enough fabric to let down, and a card of measurements that makes the next order quicker.",
+      "About 12 hours of sewing for a day dress. Thirty or more for a gown or a suit."
+    ]
+  },
+  {
+    "id": "your-time-kept",
+    "title": "Your time, kept",
+    "kind": "How we work",
+    "date": "2026",
+    "photo": {"src": "nelly-at-the-juki", "webp": true, "alt": "Nelly Makori at the JUKI with a tape measure around her neck"},
+    "summary": "Your occasion has a date. So does your dress.",
+    "body": [
+      "Your occasion has a date. So does your dress.",
+      "We keep time. Your fitting starts when we said it would. No waiting on a bench while we finish someone else.",
+      "Ready before the day. Never on the morning of it. There is always room for one last look.",
+      "Fewer trips across town. Design, fabric and measurements settled in one visit wherever we can.",
+      "News before you ask. A WhatsApp photo as your piece takes shape. You never have to chase us.",
+      "The next order is quicker. Your card is on file, so a repeat order can start with a message instead of a measuring."
+    ]
+  },
+  {
+    "id": "care-kitenge",
+    "title": "Caring for kitenge",
+    "kind": "Care guide",
+    "care": "kitenge",
+    "date": "2026",
+    "photo": {"src": "mtaani-leaf-print-dress", "webp": true, "alt": "The leaf-print kitenge day dress"},
+    "summary": "Wash cold, inside out. Keep it out of strong sun.",
+    "body": [
+      "Wash cold, inside out.",
+      "Dry in the shade; strong sun fades the print.",
+      "Iron on the back."
+    ]
+  },
+  {
+    "id": "care-chiffon-lace",
+    "title": "Caring for chiffon and lace",
+    "kind": "Care guide",
+    "care": "chiffon-lace",
+    "date": "2026",
+    "photo": {"src": "siku-lace-column-rose", "webp": true, "alt": "The rose lace column dress"},
+    "summary": "Hand wash cold, or dry clean. Steam rather than press.",
+    "body": [
+      "Hand wash cold, or dry clean.",
+      "Steam rather than press.",
+      "Hang, never fold over a wire hanger."
+    ]
+  },
+  {
+    "id": "care-satin",
+    "title": "Caring for satin",
+    "kind": "Care guide",
+    "care": "satin",
+    "date": "2026",
+    "photo": {"src": "siku-lilac-satin", "webp": true, "alt": "The lilac satin dress"},
+    "summary": "A cool iron through a cloth, and a cotton bag, not plastic.",
+    "body": [
+      "Cool iron through a cloth.",
+      "Store in a cotton bag, not plastic, so it can breathe."
+    ]
+  },
+  {
+    "id": "care-suits",
+    "title": "Caring for a suit",
+    "kind": "Care guide",
+    "care": "suits",
+    "date": "2026",
+    "photo": {"src": "koti-grey-double-breasted", "webp": true, "alt": "The grey double-breasted suit"},
+    "summary": "Brush after wearing, rest a day between wears.",
+    "body": [
+      "Brush after wearing.",
+      "Rest it a day between wears.",
+      "Hang on a wide hanger.",
+      "Dry clean sparingly."
+    ]
+  }
+]

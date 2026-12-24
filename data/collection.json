@@ -1,0 +1,645 @@
+[
+  {
+    "id": "cape-gown-mustard",
+    "name": "The cape gown, in mustard",
+    "group": "harusi",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "harusi-ruracio-cape-gown",
+        "webp": true,
+        "alt": "Floor-length mustard column gown worn just off the shoulders, with a cape falling from one side, lined in a brown and cream geometric print; worn by the bride at her ruracio"
+      }
+    ],
+    "for": "A ruracio, a reception change, or a bride who wants a second dress that is still unmistakably hers. Eva wore it to her own ruracio.",
+    "cut": "A straight-necked column that sits just off the shoulders, with a floor-length cape falling from one side.",
+    "fabric": "Stretch crepe, with a printed cotton lining.",
+    "why": "The cape is lined in a brown and cream geometric print you only see when she turns. That lining is the point of the dress.",
+    "feel": "Turn, and the print shows.",
+    "care": "",
+    "price": "From KSh 12,000",
+    "reel": "reel-before-every-entrance"
+  },
+  {
+    "id": "satin-column-kitenge-peplum",
+    "name": "The satin column, with a kitenge peplum",
+    "group": "harusi",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "harusi-satin-column",
+        "webp": true,
+        "alt": "Brown satin column dress, close to the body to the knee then opening to the floor, with a streaked orange, blue and teal kitenge peplum and short puffed sleeves"
+      }
+    ],
+    "for": "A ruracio or a wedding, as a guest who wants to be remembered.",
+    "cut": "Brown satin, close to the body down to the knee, then opening to the floor. A peplum of kitenge folds across the waist, and the same print makes the short puffed sleeves.",
+    "fabric": "Duchess satin and cotton wax print.",
+    "why": "Satin catches evening light along every seam, so the seams have to be straight. The kitenge gives it a Kenyan voice.",
+    "feel": "Satin is cool when you first put it on and warms to you within minutes.",
+    "care": "satin",
+    "price": "From KSh 6,500"
+  },
+  {
+    "id": "chiffon-mermaid-brown",
+    "name": "The chiffon mermaid, in brown",
+    "group": "harusi",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "harusi-chiffon-mermaid",
+        "webp": true,
+        "alt": "Brown chiffon mermaid gown with a fitted orange-and-yellow cowrie-print kitenge bodice, sheer brown sleeves and a draped panel over one shoulder, worn by an usher at a garden wedding"
+      }
+    ],
+    "for": "Seven ushers, one wedding, three wishes: look elegant, look expensive, and one design that flatters every one of them, whatever her shape.",
+    "cut": "A fitted kitenge bodice. Below the knee, a brown chiffon skirt gathered into a low seam and falling to the floor in deep folds. Sheer sleeves, a draped panel over one shoulder, gold beads at the neckline and cuffs. One pattern, graded and fitted seven times.",
+    "fabric": "Cotton wax-print bodice, polyester chiffon skirt.",
+    "why": "The kitenge holds its shape against the body, so the bodice sits close without boning. The chiffon does the opposite: it moves with you, and the brown lets the print do the talking.",
+    "feel": "The skirt moves a half-second behind you. You feel it settle after you've stopped walking.",
+    "care": "chiffon-lace",
+    "price": "From KSh 8,500 each, for six or more",
+    "note": "Made to your measure, two fittings. Worn to a wedding on 23 August 2026."
+  },
+  {
+    "id": "bridal-party-wine-red",
+    "name": "One red, a different dress for every woman",
+    "group": "harusi",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "harusi-bridal-party-red",
+        "webp": true,
+        "alt": "Six bridesmaids in wine-red satin around a bride in white: a shawl over a full skirt with a silver belt, one shoulder, a cape sleeve, a square neck, a draped wrap, and a fitted column with a stole"
+      }
+    ],
+    "for": "Six bridesmaids who wanted one colour but refused to wear one dress.",
+    "cut": "Read the line from the left: a shawl over a full skirt with a silver belt. One shoulder. A cape sleeve. A square neck. A draped wrap. A fitted column with a stole and a jewelled clasp.",
+    "fabric": "The same wine-red satin, cut for each woman.",
+    "why": "The colour holds the group together, so the shape can belong to each woman.",
+    "feel": "One bridesmaid took the group selfie herself. Nobody hid at the back.",
+    "care": "satin",
+    "price": "From KSh 8,500 each, for six or more"
+  },
+  {
+    "id": "ruracio-guests-kitenge",
+    "name": "Dressed for the ruracio",
+    "group": "harusi",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "harusi-ruracio-guests",
+        "webp": true,
+        "alt": "A row of ruracio guests in kitenge wax prints in mustard, indigo, red and gold: wrap skirts, a kimono, a maxi dress, a peplum and wide trousers"
+      }
+    ],
+    "for": "The day the families meet, the dowry is talked through, and everyone dresses for it.",
+    "cut": "Each guest in her own shape: wrap skirts, a kimono, a fitted maxi, wide trousers.",
+    "fabric": "Cotton wax prints in mustard, red, indigo and gold.",
+    "why": "The guests came in kitenge too: wax prints in mustard, red, indigo and gold.",
+    "feel": "Every guest in her own shape, the colours holding the day together.",
+    "care": "kitenge",
+    "price": "Written quote per outfit; see the price guide"
+  },
+  {
+    "id": "lace-column-rose",
+    "name": "The lace column, in rose",
+    "group": "siku-yangu",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "siku-lace-column-rose",
+        "webp": true,
+        "alt": "Long rose-pink corded lace column dress with a square neckline and wide straps"
+      }
+    ],
+    "for": "A birthday, a portrait, the dinner you've been waiting for.",
+    "cut": "Square neckline, wide straps, a long straight skirt. The back is the surprise: a corset lacing through metal eyelets that lets us pull the fit in to the exact line of your waist.",
+    "fabric": "Corded lace over a rose satin lining.",
+    "why": "",
+    "feel": "Listen for the soft rasp of cord through metal as it closes. Loosen it after dinner.",
+    "care": "chiffon-lace",
+    "price": "From KSh 12,500",
+    "note": "Made to measure, one or two fittings, about 2 weeks."
+  },
+  {
+    "id": "coat-dress-black",
+    "name": "The coat dress, in black",
+    "group": "siku-yangu",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "siku-coat-dress-black",
+        "webp": true,
+        "alt": "Long black coat dress with wide lapels, covered buttons, flap pockets at the hip and a slit to the thigh"
+      },
+      {
+        "src": "siku-coat-dress-and-patchwork",
+        "webp": true,
+        "alt": "The black coat dress beside a patchwork batik column dress in teal, grey, black and red"
+      }
+    ],
+    "for": "The office in the morning and dinner the same night.",
+    "cut": "A long coat cut close enough to wear as a dress. Wide lapels, covered buttons, flap pockets at the hip and a slit to the thigh.",
+    "fabric": "Mid-weight suiting.",
+    "why": "A coat cut as a dress: the lapels and covered buttons do the work, so you need nothing else.",
+    "feel": "One piece, morning to night.",
+    "care": "suits",
+    "price": "From KSh 7,500"
+  },
+  {
+    "id": "patchwork-column",
+    "name": "The patchwork column",
+    "group": "siku-yangu",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "siku-coat-dress-and-patchwork",
+        "webp": true,
+        "alt": "Patchwork column dress in rectangles of teal, grey, black and red batik, with a V neck, full gathered sleeves and a side slit",
+        "focus": "70% 50%"
+      }
+    ],
+    "for": "A day when you want to be noticed without trying too hard.",
+    "cut": "Rectangles of batik pieced into a column with a V neck, full sleeves gathered at the cuff and a side slit.",
+    "fabric": "Cotton batik.",
+    "why": "The pieces are placed by eye, so no two dresses come out alike.",
+    "feel": "Yours is the only one.",
+    "care": "kitenge",
+    "price": "From KSh 3,800"
+  },
+  {
+    "id": "off-shoulder-mini",
+    "name": "The off-shoulder mini",
+    "group": "siku-yangu",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "siku-off-shoulder-mini",
+        "webp": true,
+        "alt": "Fitted off-shoulder mini dress in a red, black and gold print with puffed sleeves, worn to an evening party"
+      }
+    ],
+    "for": "An evening party.",
+    "cut": "Straight across the shoulders, with puffed sleeves that sit off them. Fitted all the way to above the knee.",
+    "fabric": "Red, black and gold wax print.",
+    "why": "A strong print on a simple shape: the cut stays quiet so the cloth can speak.",
+    "feel": "Hands on hips is optional, but most people end up there.",
+    "care": "kitenge",
+    "price": "From KSh 4,500",
+    "reel": "reel-every-print"
+  },
+  {
+    "id": "lilac-satin",
+    "name": "The lilac satin",
+    "group": "siku-yangu",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "siku-lilac-satin",
+        "webp": true,
+        "alt": "Lilac satin dress with a boat neck, short ruched sleeves and a body gathered at the side into soft folds"
+      }
+    ],
+    "for": "A garden party, a graduation, a long lunch.",
+    "cut": "A boat neck, short sleeves ruched along the top, and a body gathered at the side.",
+    "fabric": "Satin.",
+    "why": "Gathering lets the satin lie in soft folds rather than stretching flat.",
+    "feel": "It catches the light every time you move.",
+    "care": "satin",
+    "price": "From KSh 6,500"
+  },
+  {
+    "id": "leaf-print-day-dress",
+    "name": "The leaf-print day dress",
+    "group": "mtaani",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "mtaani-leaf-print-dress",
+        "webp": true,
+        "alt": "Kitenge day dress in a braided leaf print running orange into red into blue into green, with a square neck, short sleeves and a full gathered skirt"
+      },
+      {
+        "src": "belief-leaf-print",
+        "webp": true,
+        "alt": "The leaf-print day dress, worn smiling in front of a painted wall"
+      }
+    ],
+    "for": "An ordinary Tuesday, which deserves it too.",
+    "cut": "Square neck, short sleeves, a fitted bodice and a full gathered skirt.",
+    "fabric": "Cotton wax print, braiding orange into red into blue into green.",
+    "why": "We keep the shape simple and the fit exact, so the print can be as loud as you like.",
+    "feel": "A full skirt has weight at the hem; it keeps swinging a beat after you stop.",
+    "care": "kitenge",
+    "price": "KSh 4,800"
+  },
+  {
+    "id": "crop-blouse-wide-trousers",
+    "name": "The crop blouse and wide trousers",
+    "group": "mtaani",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "mtaani-crop-blouse-wide-trousers",
+        "webp": true,
+        "alt": "Black crop blouse with puffed sleeves and a straight row of buttons, worn with grey high-waisted pleated wide-leg trousers, beside a graduate"
+      }
+    ],
+    "for": "Worn to stand beside a graduate. It works at the office on Monday too.",
+    "cut": "A black blouse cut short at the waist, with puffed sleeves and a straight row of buttons. Grey trousers, high in the waist, pleated at the front and wide all the way down.",
+    "fabric": "[PLACEHOLDER: fabric for the blouse and trousers]",
+    "why": "Separates: buy the trousers, come back for the blouse.",
+    "feel": "High-waisted and wide, so they move when you walk.",
+    "care": "",
+    "price": "Blouse from KSh 1,800 · Trousers from KSh 4,000"
+  },
+  {
+    "id": "ruffle-neck-blouse",
+    "name": "The ruffle-neck blouse",
+    "group": "mtaani",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "mtaani-ruffle-neck-blouse",
+        "webp": true,
+        "alt": "Black chiffon blouse with a frilled high neck, a ruffle along each shoulder and sheer gathered sleeves, tucked into olive wide-leg trousers"
+      }
+    ],
+    "for": "The Monday meeting, and lunch after.",
+    "cut": "A frilled high neck, a ruffle along each shoulder and sheer sleeves gathered at the wrist. Tucked into olive wide-leg trousers.",
+    "fabric": "Black chiffon.",
+    "why": "Chiffon softens a sharp outfit without losing the line.",
+    "feel": "Soft enough to smile in, sharp enough for the Monday meeting.",
+    "care": "chiffon-lace",
+    "price": "Skirts, blouses and trousers from KSh 2,800"
+  },
+  {
+    "id": "malewa-print",
+    "name": "The Malewa print",
+    "group": "mtaani",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "mtaani-malewa-print",
+        "webp": true,
+        "alt": "Strapless dress with a lilac bodice joined at the waist to a straight midi skirt in Malewa print: large blue and gold medallions on orange"
+      }
+    ],
+    "for": "A garden at noon and dinner after.",
+    "cut": "A strapless lilac bodice, joined at the waist to a straight midi skirt.",
+    "fabric": "Malewa print: large blue and gold medallions on orange.",
+    "why": "Soft on top, bold below.",
+    "feel": "Light at the shoulders, weight in the skirt.",
+    "care": "kitenge",
+    "price": "KSh 12,000"
+  },
+  {
+    "id": "double-breasted-grey",
+    "name": "The double-breasted, in grey",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-grey-double-breasted",
+        "webp": true,
+        "alt": "Mid-grey double-breasted suit with six buttons, peak lapels, a breast pocket and jetted hip pockets, worn with a navy tie"
+      }
+    ],
+    "for": "Work, weddings, and the day you will look back on.",
+    "cut": "Mid-grey, six buttons, peak lapels that roll rather than lie flat, a breast pocket and jetted hip pockets. Trousers with a clean front and a pressed crease.",
+    "fabric": "Poly-viscose suiting, mid-weight, for Nairobi's year-round days.",
+    "why": "A suit is the one garment where everyone can tell whether it was made for you.",
+    "feel": "The collar sits on your neck with no gap, and you can still reach forward to shake a hand.",
+    "care": "suits",
+    "price": "Two-piece from KSh 10,000"
+  },
+  {
+    "id": "double-breasted-navy",
+    "name": "The double-breasted, in navy",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-navy-double-breasted",
+        "webp": true,
+        "alt": "Graduate in a navy double-breasted suit with flapped pockets, a red tie and a red pocket square, beside a stool holding a gown and scroll"
+      }
+    ],
+    "for": "A graduation day. The photographs last longer than the party.",
+    "cut": "Navy, six buttons, flapped pockets. The jacket closes flat across the front with no pull at the buttons.",
+    "fabric": "Poly-viscose suiting.",
+    "why": "Hands clasped in front, and the jacket still lies flat. That only happens when the buttons sit where your waist actually is.",
+    "feel": "Sit down and it stays closed.",
+    "care": "suits",
+    "price": "Two-piece from KSh 10,000"
+  },
+  {
+    "id": "three-piece-evening",
+    "name": "One evening, three ways",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-dinner-three-men",
+        "webp": true,
+        "alt": "Three men at a formal dinner: a navy suit with a lilac waistcoat and striped tie; a black robe embroidered in grey worn with coral beads, a cap and a cane; and a navy double-breasted suit with a red tie"
+      }
+    ],
+    "for": "A formal dinner, and not one of them dressed like the others.",
+    "cut": "A navy three-piece with a lilac waistcoat. A black robe over trousers, embroidered in grey at the chest and down the front. The navy double-breasted.",
+    "fabric": "Suiting; embroidered robe cloth. Ask for a printed lining with any suit.",
+    "why": "A suit doesn't have to wait for an occasion. Wear the three-piece with trainers too.",
+    "feel": "Three men, three ways to dress for one evening.",
+    "care": "suits",
+    "price": "Three-piece from KSh 13,000"
+  },
+  {
+    "id": "kitenge-panel-jacket",
+    "name": "The kitenge-panel jacket",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-kitenge-panel-jacket",
+        "webp": true,
+        "alt": "Black mandarin-collar jacket with orange chain-stitch embroidery at the collar and cuffs and two front panels of cowrie-motif wax print divided by a black band at the waist"
+      }
+    ],
+    "for": "A ruracio, a launch, any evening you want the room to look twice.",
+    "cut": "Black jacket, mandarin collar. Cotton wax print with cowrie motifs set in as two front panels, divided by a black band at the waist.",
+    "fabric": "Black suiting with cotton wax-print panels.",
+    "why": "Orange chain-stitch embroidery at collar and cuffs picks up the print.",
+    "feel": "Quiet at the back, loud at the front.",
+    "care": "suits",
+    "price": "From KSh 8,000",
+    "note": "The photograph was taken before the final trim, and we kept it. Yours leaves trimmed and pressed."
+  },
+  {
+    "id": "navy-waistcoat",
+    "name": "The navy waistcoat",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-navy-waistcoat",
+        "webp": true,
+        "alt": "Graduate in a navy four-button waistcoat with welt pockets, navy trousers and a red tie"
+      }
+    ],
+    "for": "Cap on, gown off, on graduation day.",
+    "cut": "Four buttons and welt pockets, with matching trousers.",
+    "fabric": "Navy suiting.",
+    "why": "Take the jacket off and the waistcoat still has to fit. A waistcoat sits close, so a few millimetres at the side seam show.",
+    "feel": "Close, but never tight.",
+    "care": "suits",
+    "price": "From KSh 4,500"
+  },
+  {
+    "id": "check-waistcoat",
+    "name": "The check waistcoat",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-check-waistcoat",
+        "webp": true,
+        "alt": "Waistcoat in a large green, cream and black check with flap pockets, lined in a navy palm print that shows at the neck"
+      }
+    ],
+    "for": "Weddings, Sundays, and the man who likes a little colour.",
+    "cut": "Large check, flap pockets, a pointed hem.",
+    "fabric": "Woven check, lined in a navy palm print.",
+    "why": "The lining shows at the neck. Ask for a printed lining with any suit.",
+    "feel": "A surprise only you know is there, until you take the jacket off.",
+    "care": "suits",
+    "price": "From KSh 4,500"
+  },
+  {
+    "id": "quarter-zip-pullover",
+    "name": "The quarter-zip pullover",
+    "group": "kila-siku",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "kila-siku-quarter-zip",
+        "webp": true,
+        "alt": "Black quarter-zip pullover with a high collar and House of Nemak's embroidered in gold at the chest"
+      }
+    ],
+    "for": "A workout, the school run, or a cold Nairobi morning in July.",
+    "cut": "A high collar and a short zip, loose enough to move in. Our name, stitched at the chest.",
+    "fabric": "Lightweight and breathable.",
+    "why": "Not everything needs a fitting. This is the piece we make for everyone.",
+    "feel": "Colours: black, navy, grey. Sizes: S, M, L, XL, XXL.",
+    "care": "",
+    "price": "KSh 450",
+    "note": "Free delivery within Nairobi."
+  },
+  {
+    "id": "burgundy-double-breasted",
+    "name": "The burgundy double-breasted",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-burgundy-db",
+        "webp": true,
+        "alt": "Burgundy double-breasted suit with peak lapels and a buttoned half-belt across the front, worn with a wine-red bow tie and pocket square"
+      },
+      {
+        "src": "koti-burgundy-db-seated",
+        "webp": true,
+        "alt": "The burgundy double-breasted suit, seated, showing the six-button front and matching trousers"
+      }
+    ],
+    "for": "A dinner, a wedding, a portrait: an evening when you want to be remembered.",
+    "cut": "A burgundy double-breasted jacket with peak lapels and a buttoned half-belt across the front, over matching trousers with a pressed crease.",
+    "fabric": "",
+    "why": "",
+    "feel": "Worn here with a wine-red bow tie and pocket square.",
+    "care": "suits",
+    "price": "Two-piece from KSh 10,000"
+  },
+  {
+    "id": "charcoal-three-piece",
+    "name": "The charcoal three-piece",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-charcoal-db",
+        "webp": true,
+        "alt": "Charcoal double-breasted jacket with a fine stripe and wide peak lapels, worn with a black velvet bow tie"
+      },
+      {
+        "src": "koti-charcoal-waistcoat",
+        "webp": true,
+        "alt": "The matching charcoal waistcoat and trousers, worn with a pale blue shirt and a velvet bow tie"
+      }
+    ],
+    "for": "Black tie, and the evenings that ask for it.",
+    "cut": "Charcoal suiting with a fine stripe: a double-breasted jacket with wide peak lapels, a matching waistcoat and trousers.",
+    "fabric": "",
+    "why": "",
+    "feel": "Take the jacket off and the waistcoat still fits.",
+    "care": "suits",
+    "price": "Three-piece from KSh 13,000"
+  },
+  {
+    "id": "print-shirt-jacket",
+    "name": "The African print shirt jacket",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-print-shirt-jacket",
+        "webp": true,
+        "alt": "Collarless shirt jacket in a woven grey, blue and black print with an asymmetric front of gold-rimmed buttons and a chest pocket, worn with black trousers"
+      },
+      {
+        "src": "koti-print-shirt-jacket-2",
+        "webp": true,
+        "alt": "The African print shirt jacket, smiling in front of a window-lit green wall"
+      }
+    ],
+    "for": "His only request: \"Make me something that feels like me.\" He walked out feeling ten feet tall.",
+    "cut": "Collarless and clean, with a chest pocket and an asymmetric front fastened by gold-rimmed buttons.",
+    "fabric": "Woven print in grey, blue and black.",
+    "why": "",
+    "feel": "",
+    "care": "",
+    "price": "Price on request",
+    "reel": "reel-print-shirt-jacket"
+  },
+  {
+    "id": "green-pinstripe-two-piece",
+    "name": "The green pinstripe two-piece",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "koti-green-pinstripe",
+        "webp": true,
+        "alt": "Deep green pinstripe long-sleeved top and matching trousers, worn on graduation day under a black stole"
+      },
+      {
+        "src": "koti-green-pinstripe-arms",
+        "webp": true,
+        "alt": "The green pinstripe two-piece, arms crossed, worn with a graduation cap and stole"
+      }
+    ],
+    "for": "Graduation day, Class of 2026.",
+    "cut": "A long-sleeved top in deep green pinstripe with side slits, over matching straight trousers.",
+    "fabric": "",
+    "why": "",
+    "feel": "",
+    "care": "",
+    "price": "Price on request"
+  },
+  {
+    "id": "graduation-navy",
+    "name": "Graduation day, in navy",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "grad-navy-full",
+        "webp": true,
+        "alt": "Navy double-breasted suit with a red tie, worn under a graduation gown on campus"
+      },
+      {
+        "src": "grad-navy-close",
+        "webp": true,
+        "alt": "Close view of the navy double-breasted suit and red tie under the gown and stole, Class of 2025"
+      }
+    ],
+    "for": "The day the gown comes off for the photographs.",
+    "cut": "Navy double-breasted, with matching trousers, worn with a red tie under the gown.",
+    "fabric": "",
+    "why": "",
+    "feel": "",
+    "care": "suits",
+    "price": "Two-piece from KSh 10,000"
+  },
+  {
+    "id": "burgundy-satin-gown",
+    "name": "The wine satin gown",
+    "group": "siku-yangu",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "siku-burgundy-satin",
+        "webp": true,
+        "alt": "Full-length wine satin gown with wide straps, ruched across the bodice and hips, flaring from the knee to the floor"
+      }
+    ],
+    "for": "A dinner, a wedding, an evening you have been waiting for.",
+    "cut": "Wide straps, ruched across the bodice and hips, then a skirt that flares from the knee to the floor.",
+    "fabric": "Satin.",
+    "why": "",
+    "feel": "",
+    "care": "satin",
+    "price": "Price on request"
+  },
+  {
+    "id": "print-party",
+    "name": "One print, the whole party",
+    "group": "harusi",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "print-group-3",
+        "webp": true,
+        "alt": "Four women in matching orange, black and gold wax-print maxi dresses with black lace sleeves, posing on a lawn"
+      },
+      {
+        "src": "print-three",
+        "webp": true,
+        "alt": "Three women in the matching wax-print dresses with black lace yokes"
+      },
+      {
+        "src": "print-single-1",
+        "webp": true,
+        "alt": "One of the wax-print maxi dresses with black lace sleeves, worn on a lawn"
+      }
+    ],
+    "for": "Bridesmaids, and the people who stand beside them.",
+    "cut": "Fitted maxi dresses in the same orange, black and gold wax print, with black lace sleeves and a lace yoke at the neckline.",
+    "fabric": "Cotton wax print with black lace.",
+    "why": "",
+    "feel": "Same print, every woman fitted to her own body.",
+    "care": "kitenge",
+    "price": "From KSh 8,500 each, for six or more"
+  },
+  {
+    "id": "print-trim-shirt",
+    "name": "The print-trim shirt",
+    "group": "koti",
+    "season": "season-one-2026",
+    "photos": [
+      {
+        "src": "print-couple-3",
+        "webp": true,
+        "alt": "Black long-sleeved shirt trimmed in orange wax print at the collar, placket and cuffs, worn beside a matching wax-print dress"
+      },
+      {
+        "src": "print-couple-1",
+        "webp": true,
+        "alt": "The print-trim shirt and the matching wax-print maxi dress, side by side"
+      },
+      {
+        "src": "print-couple-2",
+        "webp": true,
+        "alt": "The print-trim shirt, arms crossed, beside the matching dress"
+      }
+    ],
+    "for": "To stand beside her in the same print.",
+    "cut": "A black long-sleeved shirt, trimmed in the orange wax print at the collar, down the placket and at the cuffs.",
+    "fabric": "",
+    "why": "",
+    "feel": "",
+    "care": "",
+    "price": "Price on request"
+  }
+]

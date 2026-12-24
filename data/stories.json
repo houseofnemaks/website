@@ -1,0 +1,40 @@
+{
+  "stories": [
+    {
+      "id": "seven-ushers",
+      "title": "Seven ushers, one wedding",
+      "photo": {"src": "harusi-chiffon-mermaid", "webp": true, "alt": "An usher in the brown chiffon mermaid gown with a cowrie kitenge bodice"},
+      "problem": "Seven women, seven different bodies, and one brief: look elegant, look expensive, and every one of them must look good.",
+      "did": "One design, the brown chiffon mermaid with a cowrie kitenge bodice, graded and fitted to each usher separately.",
+      "changed": "Seven women who matched as a group and still looked like themselves. They walked her car in, every one of them, all the way.",
+      "piece": "chiffon-mermaid-brown"
+    },
+    {
+      "id": "eva-kembo-ruracio",
+      "title": "Eva and Kembo's ruracio",
+      "photo": {"src": "harusi-ruracio-cape-gown", "webp": true, "alt": "Eva in the mustard cape gown at her ruracio"},
+      "problem": "Two outfits for the day the families meet, which had to belong together without looking like a uniform.",
+      "did": "A mustard cape gown for Eva, lined in print. A black mandarin-collar jacket for Kembo, cut with a stripe of the same mustard across the shoulder.",
+      "changed": "The couple chose that photograph for their thank-you card.",
+      "piece": "cape-gown-mustard"
+    },
+    {
+      "id": "bridal-party-red",
+      "title": "A bridal party in red",
+      "photo": {"src": "harusi-bridal-party-red", "webp": true, "alt": "Six bridesmaids in wine-red satin around the bride"},
+      "problem": "Six bridesmaids who wanted one colour but refused to wear one dress.",
+      "did": "One wine-red satin, six different cuts: a shawl, one shoulder, a cape sleeve, a square neck, a wrap, a column with a stole.",
+      "changed": "One bridesmaid took the group selfie herself. Nobody hid at the back.",
+      "piece": "bridal-party-wine-red"
+    }
+  ],
+  "wallNote": "Want to hear it from them? Ask us, and with their permission we will put you in touch.",
+  "wall": [
+    {"src": "harusi-bridal-party-red", "webp": true, "alt": "Bridal party in wine-red satin", "caption": "A bridal party in red", "permission": "[PLACEHOLDER: confirm the clients are happy to appear on the website]"},
+    {"src": "harusi-ruracio-guests", "webp": true, "alt": "Ruracio guests in kitenge", "caption": "Guests at a ruracio", "permission": "[PLACEHOLDER: confirm]"},
+    {"src": "mtaani-crop-blouse-wide-trousers", "webp": true, "alt": "A graduate and a guest in a crop blouse and wide trousers", "caption": "Graduation day", "permission": "[PLACEHOLDER: confirm]"},
+    {"src": "koti-dinner-three-men", "webp": true, "alt": "Three men dressed for a formal dinner", "caption": "A formal dinner", "permission": "[PLACEHOLDER: confirm]"},
+    {"src": "siku-off-shoulder-mini", "webp": true, "alt": "The off-shoulder mini at an evening party", "caption": "An evening party", "permission": "[PLACEHOLDER: confirm]"},
+    {"src": "harusi-chiffon-mermaid", "webp": true, "alt": "An usher in brown chiffon at a garden wedding", "caption": "23 August 2026", "permission": "[PLACEHOLDER: confirm]"}
+  ]
+}

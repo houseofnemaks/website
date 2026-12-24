@@ -1,0 +1,35 @@
+{
+  "current": "season-one-2026",
+  "seasons": [
+    {
+      "id": "season-one-2026",
+      "name": "Season One, 2026",
+      "intro": "Four groups of clothes, sorted by where you will wear them rather than by what they are called. We gave them Swahili names, the plain words for what they are.",
+      "hero": {
+        "photo": "harusi-bridal-party-red",
+        "webp": true,
+        "alt": "A bride in a white lace mermaid gown with six bridesmaids in wine-red satin, each dress cut differently, laughing as one takes a selfie",
+        "focus": "62% 30%",
+        "customCrops": true
+      },
+      "accent": "#B8913A",
+      "featured": [
+        "burgundy-double-breasted",
+        "print-party",
+        "print-shirt-jacket",
+        "burgundy-satin-gown",
+        "cape-gown-mustard",
+        "lace-column-rose",
+        "charcoal-three-piece",
+        "leaf-print-day-dress"
+      ],
+      "drop": {
+        "show": true,
+        "title": "The quarter-zip pullover",
+        "text": "Not everything needs a fitting. Lightweight and breathable, with a high collar and a short zip. Black, navy or grey, S to XXL. Free delivery within Nairobi.",
+        "price": "KSh 450",
+        "piece": "quarter-zip-pullover"
+      }
+    }
+  ]
+}
