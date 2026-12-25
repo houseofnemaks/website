@@ -130,7 +130,7 @@ export function pieceDetail(p, d, { root = '', headingTag = 'h1' } = {}) {
       <a class="btn btn-gold btn-wide" href="${book}" target="_blank" rel="noopener">${waIcon()}Book this piece on WhatsApp</a>
       <a class="btn btn-line-dark btn-wide" href="${root}book.html?piece=${encodeURIComponent(p.id)}">Book a fitting</a>
     </div>
-    <ul class="trust"><li>Written price before we cut</li><li>Up to three fittings included</li><li>Free repairs for as long as you own it</li>${p.group === 'kila-siku' ? '' : '<li>Made only for you, so not same-day: tell us your date first</li>'}</ul>
+    <ul class="trust"><li>Written price before we cut</li><li>Up to three fittings included</li><li>Free adjustments for 2 weeks</li>${p.group === 'kila-siku' ? '' : '<li>Made only for you, so not same-day: tell us your date first</li>'}</ul>
     ${acc('The story', story, true)}
     ${acc('Fabric & care', fabric)}
     ${acc(p.group === 'kila-siku' ? 'Ordering' : 'Fittings & timing', fit)}
