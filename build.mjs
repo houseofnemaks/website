@@ -112,7 +112,7 @@ function storeLd() {
   return { '@context': 'https://schema.org', '@type': 'ClothingStore', name: d.site.name, slogan: d.site.brandLine, url: d.site.url + '/',
     image: d.site.url + '/img/og.jpg', logo: d.site.url + '/icon-512.png', telephone: d.site.phoneIntl, email: d.site.emailOrders,
     foundingDate: '2025-11', founder: { '@type': 'Person', name: 'Nelly Makori' },
-    address: { '@type': 'PostalAddress', addressLocality: 'Nairobi', addressCountry: 'KE' }, areaServed: 'Nairobi',
+    address: { '@type': 'PostalAddress', addressLocality: 'Nairobi', addressCountry: 'KE' }, areaServed: ['Nairobi', 'Kenya'], description: 'Made-to-measure clothing in Nairobi: ruracio and wedding gowns, bridesmaid and usher dresses, graduation outfits, kitenge and African print designs, and tailored suits.', knowsAbout: ['Tailoring', 'Made-to-measure clothing', 'Ruracio outfits', 'Bridesmaid dresses', 'Kitenge designs', 'Suits', 'Alterations'], hasMap: undefined,
     priceRange: 'KSh 450 – KSh 38,000', openingHours: 'Mo-Fr 08:00-18:00', sameAs: [d.site.instagram, d.site.tiktok],
     makesOffer: d.prices.rows.map((r) => ({ '@type': 'Offer', name: r.piece, priceCurrency: 'KES', description: r.price })) };
 }
